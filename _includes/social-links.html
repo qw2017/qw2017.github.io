@@ -1,6 +1,6 @@
 <ul class="link-list">
   {%- if site.author.email and site.author.email != "" %}
-  <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+  <li><a href="mailto:{{ site.author.email }}">{{ site.author.email | escape }}</a></li>
   {%- endif -%}
   {%- for link in site.data.social -%}
     {%- if link.url and link.url != "" %}
