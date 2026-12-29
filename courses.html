@@ -1,0 +1,28 @@
+---
+layout: page
+title: Courses
+permalink: /courses/
+---
+{%- for group in site.data.courses %}
+<h2>{{ group.group | escape }}</h2>
+<ul class="courses wide">
+  {%- for course in group.items %}
+  <li class="courses__row">
+    <span class="courses__code">{{ course.code | escape }}</span>
+    <span class="courses__main">
+      <span class="courses__title">
+        {%- if course.url and course.url != "" -%}
+        <a href="{{ course.url }}">{{ course.title | escape }}</a>
+        {%- else -%}
+        {{ course.title | escape }}
+        {%- endif -%}
+      </span>
+      {%- if course.level and course.level != "" %}
+      <span class="courses__level">{{ course.level | escape }}</span>
+      {%- endif %}
+    </span>
+    <span class="courses__terms">{{ course.terms | escape }}</span>
+  </li>
+  {%- endfor %}
+</ul>
+{%- endfor %}

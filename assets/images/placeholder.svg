@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Placeholder image">
+  <rect width="800" height="500" fill="#e9ecef"/>
+  <g stroke="#cfd4da" stroke-width="2" fill="none">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800"/>
+    <path d="M100 0V500M200 0V500M300 0V500M400 0V500M500 0V500M600 0V500M700 0V500"/>
+  </g>
+  <rect x="300" y="200" width="200" height="100" fill="#c2410c" opacity=".85"/>
+</svg>

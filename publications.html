@@ -1,0 +1,24 @@
+---
+layout: page
+title: Publications
+permalink: /publications/
+---
+{%- for section in site.data.publications %}
+<h2>{{ section.category | escape }}</h2>
+<ul class="pubs wide">
+  {%- for pub in section.items %}
+  <li class="pubs__row">
+    <span class="pubs__year">{{ pub.year | escape }}</span>
+    <span class="pubs__text">
+      {{ pub.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+      {%- if pub.doi and pub.doi != "" %}
+      <a href="https://doi.org/{{ pub.doi }}">DOI: {{ pub.doi }}</a>
+      {%- endif -%}
+      {%- if pub.url and pub.url != "" %}
+      <a href="{{ pub.url }}">Link</a>
+      {%- endif %}
+    </span>
+  </li>
+  {%- endfor %}
+</ul>
+{%- endfor %}

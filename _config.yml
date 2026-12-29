@@ -1,0 +1,46 @@
+# ---------------------------------------------------------------
+# Site settings. Edit the values below, then rebuild the site.
+# (Changes to this file need a restart of `jekyll serve`.)
+# ---------------------------------------------------------------
+
+title: "Qiong Wang"                     # shown in the sidebar and browser tab
+tagline: "I study how communities move from ideas to action on climate resilience, through planning policy, design and teaching."
+description: "Qiong Wang is an Assistant Professor in the College of Environment and Design at the University of Georgia and director of the X-Resilience Lab."
+
+url: "https://qw2017.github.io"
+baseurl: ""
+
+author:
+  name: "Qiong Wang"
+  credentials: "Ph.D."                  # shown after the name on the About page
+  role: "Assistant Professor"
+  affiliation: "College of Environment and Design, University of Georgia"
+  affiliation_url: "https://ced.uga.edu/team_member/qiong-wang/"
+  email: "Qiong.Wang@uga.edu"           # leave empty to hide
+  photo: "/assets/images/people/qiong-wang.jpg"
+  cv: ""                                # e.g. /assets/files/cv.pdf (leave empty to hide)
+
+# ---------------------------------------------------------------
+# Build settings. You normally do not need to change these.
+# ---------------------------------------------------------------
+
+markdown: kramdown
+
+collections:
+  projects:
+    output: true
+    permalink: /:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "project"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules

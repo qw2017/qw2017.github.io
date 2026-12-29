@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.summary | default: site.description | strip_html | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+  <div class="shell">
+    {% include sidebar.html %}
+    <div class="main">
+      <main class="content">
+        {{ content }}
+      </main>
+      <footer class="page-foot">
+        {% include social-links.html %}
+        <p class="copyright">&copy; {{ site.time | date: '%Y' }} {{ site.author.name | escape }}</p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

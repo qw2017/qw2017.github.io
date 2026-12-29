@@ -1,0 +1,8 @@
+# X-Resilience Lab members, in display order.
+# `photo` is a path under /assets/images/people/. Leave it empty ("") to show
+# a grey placeholder. `bio` is optional; *asterisks* make italics.
+
+- name: "Qiong Wang"
+  role: "Founder and Director"
+  photo: "/assets/images/people/qiong-wang.jpg"
+  bio: ""

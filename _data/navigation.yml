@@ -1,0 +1,11 @@
+# Sidebar navigation, in display order.
+- title: About
+  url: /about/
+- title: Projects
+  url: /
+- title: X-Resilience Lab
+  url: /x-resilience-lab/
+- title: Courses
+  url: /courses/
+- title: Publications
+  url: /publications/
