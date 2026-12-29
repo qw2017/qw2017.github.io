@@ -1,21 +1,18 @@
 ---
 title: "AI-Assisted Ideation and Digital Fabrication for Living Shorelines"
 summary: "Third-year landscape architecture students combine AI-assisted ideation with digital fabrication to design adaptive living shoreline infrastructure."
-image: /assets/images/placeholder.svg
+image: /assets/images/projects/art-shoreline.svg
 image_alt: ""
 order: 1
+role: "Principal Investigator"
+period: "2024–2025"
+funding: "Learning Technologies Grant, Center for Teaching and Learning, University of Georgia"
 ---
 
 In Advanced Landscape Ecology (LAND 4360) in fall 2025, third-year Bachelor of
 Landscape Architecture students combined AI-assisted ideation with digital
 fabrication to design adaptive living shoreline infrastructure. The course work
 was developed with Y. Wang at Louisiana State University.
-
-## Details
-
-- **Role:** Principal Investigator
-- **Period:** 2024–2025
-- **Funding:** Learning Technologies Grant, Center for Teaching and Learning, University of Georgia
 
 ## Recognition
 

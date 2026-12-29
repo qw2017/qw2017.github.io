@@ -1,11 +1,11 @@
 ---
 layout: default
 ---
-<article class="prose">
-  <div class="about-head wide">
+<article class="prose page-wrap">
+  <header class="about-head wide">
     <div class="about-head__text">
       <p class="label">About</p>
-      <h1>{{ site.author.name | escape }}{% if site.author.credentials and site.author.credentials != "" %}, {{ site.author.credentials | escape }}{% endif %}</h1>
+      <h1 class="display">{{ site.author.name | escape }}{% if site.author.credentials and site.author.credentials != "" %}, {{ site.author.credentials | escape }}{% endif %}</h1>
       <p class="about-head__role">
         {{ site.author.role | escape }}<br>
         {%- if site.author.affiliation_url and site.author.affiliation_url != "" %}
@@ -16,9 +16,11 @@ layout: default
       </p>
     </div>
     {%- if site.author.photo and site.author.photo != "" %}
-    <img class="about-head__photo" src="{{ site.author.photo | relative_url }}" alt="Portrait of {{ site.author.name | escape }}">
+    <div class="portrait reveal">
+      <img src="{{ site.author.photo | relative_url }}" alt="Portrait of {{ site.author.name | escape }}">
+    </div>
     {%- endif %}
-  </div>
+  </header>
   {{ content }}
   {%- if site.author.cv and site.author.cv != "" %}
   <p><a class="button" href="{{ site.author.cv | relative_url }}">Curriculum Vitae (PDF)</a></p>

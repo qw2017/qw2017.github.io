@@ -4,7 +4,7 @@ title: Courses
 permalink: /courses/
 ---
 {%- for group in site.data.courses %}
-<h2>{{ group.group | escape }}</h2>
+<h2 class="wide">{{ group.group | escape }}</h2>
 <ul class="courses wide">
   {%- for course in group.items %}
   <li class="courses__row">

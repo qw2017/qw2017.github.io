@@ -1,9 +1,12 @@
 ---
 title: "UGA–LSU Interdisciplinary Resilience Studios"
 summary: "A cross-institutional studio where planning and landscape architecture students design for community resilience together."
-image: /assets/images/placeholder.svg
+image: /assets/images/projects/art-studios.svg
 image_alt: ""
 order: 2
+role: "Studio instructor and co-advisor"
+period: "2024–present"
+partners: "Y. Wang, Louisiana State University"
 ---
 
 Urban Planning and Design Studio I (PLAN 6520) brings planning and landscape

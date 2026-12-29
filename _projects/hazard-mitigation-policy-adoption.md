@@ -1,9 +1,11 @@
 ---
 title: "From Ideas to Actions: Hazard Mitigation Policy Adoption"
 summary: "How hazard mitigation policies get adopted, studied through the floodplain property buyout program."
-image: /assets/images/placeholder.svg
+image: /assets/images/projects/art-buyouts.svg
 image_alt: ""
 order: 3
+role: "Doctoral research"
+partners: "Dr. Yang Zhang, Virginia Tech"
 ---
 
 This research examines how hazard mitigation policies move from ideas to

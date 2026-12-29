@@ -1,10 +1,9 @@
 ---
-layout: page
+layout: lab
 title: X-Resilience Lab
 permalink: /x-resilience-lab/
+lead: "Founded and directed by Qiong Wang."
 ---
-
-<p class="lead">The X-Resilience Lab at the University of Georgia was founded and is directed by Qiong Wang.</p>
 
 ## What we do
 

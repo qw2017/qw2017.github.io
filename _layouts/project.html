@@ -1,14 +1,53 @@
 ---
 layout: default
 ---
-<article class="prose">
-  <p class="label"><a href="{{ '/' | relative_url }}">&larr; Projects</a></p>
-  <h1>{{ page.title | escape }}</h1>
-  {%- if page.summary %}
-  <p class="lead">{{ page.summary }}</p>
-  {%- endif %}
+{%- assign projects = site.projects | sort: "order" -%}
+{%- assign idx = 0 -%}
+{%- for p in projects -%}
+  {%- if p.url == page.url -%}{%- assign idx = forloop.index0 -%}{%- endif -%}
+{%- endfor -%}
+{%- assign next_idx = idx | plus: 1 -%}
+{%- if next_idx >= projects.size -%}{%- assign next_idx = 0 -%}{%- endif -%}
+{%- assign next_project = projects[next_idx] -%}
+<article class="project">
+  <header class="project__head">
+    <p class="label"><a href="{{ '/' | relative_url }}">&larr; All projects</a></p>
+    <h1 class="display">{{ page.title | escape }}</h1>
+    {%- if page.summary %}
+    <p class="lead">{{ page.summary }}</p>
+    {%- endif %}
+  </header>
   {%- if page.image %}
-  <img class="hero-image wide" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' | escape }}">
+  <div class="project__media">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' | escape }}" style="view-transition-name: p-{{ page.slug }}">
+  </div>
   {%- endif %}
-  {{ content }}
+  {%- if page.role or page.period or page.funding or page.partners %}
+  <dl class="facts reveal">
+    {%- if page.role %}
+    <div><dt>Role</dt><dd>{{ page.role | escape }}</dd></div>
+    {%- endif %}
+    {%- if page.period %}
+    <div><dt>Period</dt><dd>{{ page.period | escape }}</dd></div>
+    {%- endif %}
+    {%- if page.funding %}
+    <div><dt>Funding</dt><dd>{{ page.funding | escape }}</dd></div>
+    {%- endif %}
+    {%- if page.partners %}
+    <div><dt>With</dt><dd>{{ page.partners | escape }}</dd></div>
+    {%- endif %}
+  </dl>
+  {%- endif %}
+  <div class="prose project__body">
+    {{ content }}
+  </div>
 </article>
+{%- if next_project and next_project.url != page.url %}
+<a class="next" href="{{ next_project.url | relative_url }}">
+  <span class="next__text">
+    <span class="label">Next project</span>
+    <span class="next__title">{{ next_project.title | escape }}</span>
+  </span>
+  <span class="next__arrow" aria-hidden="true">&rarr;</span>
+</a>
+{%- endif %}

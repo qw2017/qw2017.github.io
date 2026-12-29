@@ -1,9 +1,10 @@
 ---
 title: "Resilience Quotient Planning Tool"
 summary: "A planning tool that connects planning policy and practice for climate change adaptation."
-image: /assets/images/placeholder.svg
+image: /assets/images/projects/art-quotient.svg
 image_alt: ""
 order: 4
+partners: "Y. Zhang, M. Simons and J. Sharp"
 ---
 
 The Resilience Quotient is a planning tool aimed at improving the interplay

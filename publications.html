@@ -3,9 +3,20 @@ layout: page
 title: Publications
 permalink: /publications/
 ---
+{%- assign total = 0 -%}
+{%- for section in site.data.publications -%}
+  {%- assign total = total | plus: section.items.size -%}
+{%- endfor %}
+<div class="chips wide" role="group" aria-label="Filter publications by type">
+  <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All <span>{{ total }}</span></button>
+  {%- for section in site.data.publications %}
+  <button class="chip" type="button" data-filter="{{ section.category | slugify }}" aria-pressed="false">{{ section.category | escape }} <span>{{ section.items.size }}</span></button>
+  {%- endfor %}
+</div>
 {%- for section in site.data.publications %}
+<section class="pub-group wide" data-category="{{ section.category | slugify }}">
 <h2>{{ section.category | escape }}</h2>
-<ul class="pubs wide">
+<ul class="pubs">
   {%- for pub in section.items %}
   <li class="pubs__row">
     <span class="pubs__year">{{ pub.year | escape }}</span>
@@ -21,4 +32,5 @@ permalink: /publications/
   </li>
   {%- endfor %}
 </ul>
+</section>
 {%- endfor %}

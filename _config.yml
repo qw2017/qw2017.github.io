@@ -4,7 +4,16 @@
 # ---------------------------------------------------------------
 
 title: "Qiong Wang"                     # shown in the sidebar and browser tab
-tagline: "I study how communities move from ideas to action on climate resilience, through planning policy, design and teaching."
+tagline: "I study how communities move from <em>ideas to action</em> on climate resilience, through planning policy, design and teaching."   # large text on the home page; <em>…</em> colors a phrase
+hero_label: "Assistant Professor · University of Georgia"   # small line above the large text (leave empty to hide)
+keywords:                               # scrolling strip on the home page (remove all to hide)
+  - "Climate resilience"
+  - "Hazard mitigation"
+  - "Planning policy"
+  - "Living shorelines"
+  - "Floodplain buyouts"
+  - "Design studios"
+  - "Community planning"
 description: "Qiong Wang is an Assistant Professor in the College of Environment and Design at the University of Georgia and director of the X-Resilience Lab."
 
 url: "https://qw2017.github.io"
