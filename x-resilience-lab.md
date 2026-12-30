@@ -7,7 +7,10 @@ lead: "Founded and directed by Qiong Wang."
 
 ## What we do
 
-[Describe the lab's mission and approach in a paragraph or two.]
+The X-Resilience Lab studies how local governments adopt hazard mitigation
+policies, and how planning and design can help communities adapt to climate
+change. The lab works through research, design studios and teaching, with
+community partners and with colleagues at other universities.
 
 ## Current work
 

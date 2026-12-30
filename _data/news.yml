@@ -1,0 +1,48 @@
+# News items shown on the About page under "In the news", newest first.
+# Each item: date (as it should appear), title, source, url, and an optional note.
+# Only news that the college or the university has published goes here.
+
+- date: "Sep 2026"
+  title: "CED Students Awarded at 2026 ASLA Georgia Awards Gala"
+  source: "College of Environment and Design"
+  url: "https://ced.uga.edu/ced-students-awarded-at-2026-asla-georgia-awards-gala/"
+  note: "One Honor Award and two Merit Awards for student projects advised by Qiong Wang."
+
+- date: "Jun 2026"
+  title: "GAIT Fellows explore the use of AI in the classroom"
+  source: "UGA Today"
+  url: "https://news.uga.edu/gait-fellows-explore-the-use-of-ai-in-the-classroom/"
+  note: "Generative AI & Teaching Faculty Fellows, 2025–2026."
+
+- date: "2026"
+  title: "Honors Week 2026"
+  source: "UGA Provost's Office"
+  url: "https://provost.uga.edu/events-programs/honors-week/honors-week-2026/"
+  note: "Listed under Outstanding Teaching Awards for the College of Environment and Design."
+
+- date: "Mar 2026"
+  title: "CED-Led Project Receives Presidential Interdisciplinary Seed Grant"
+  source: "College of Environment and Design"
+  url: "https://ced.uga.edu/ced-led-project-receives-presidential-interdisciplinary-seed-grant/"
+  note: "Principal investigator of “AI-Driven Decision Support Platform for Smart Disaster Resilience Planning.”"
+
+- date: "Mar 2026"
+  title: "Newest round of Presidential Interdisciplinary Seed Grants announced"
+  source: "UGA Today"
+  url: "https://news.uga.edu/newest-round-of-presidential-interdisciplinary-seed-grants-announced/"
+
+- date: "Sep 2024"
+  title: "Dr. Qiong Wang: Championing Community-Engaged Research and Resilience in Georgia"
+  source: "College of Environment and Design"
+  url: "https://ced.uga.edu/dr-qiong-wang-championing-community-engaged-research-and-resilience-in-georgia/"
+  note: "Rural Engagement Seed Grant."
+
+- date: "Sep 2024"
+  title: "Faculty members named Service-Learning Fellows for 2024-2025"
+  source: "UGA Today"
+  url: "https://news.uga.edu/faculty-members-named-service-learning-fellows-for-2024-2025/"
+
+- date: "Sep 2024"
+  title: "New funding for UGA faculty to address rural issues"
+  source: "UGA Today"
+  url: "https://news.uga.edu/new-funding-for-uga-faculty-to-address-rural-issues/"

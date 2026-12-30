@@ -1,0 +1,12 @@
+{%- comment -%} List of news items from _data/news.yml. {%- endcomment -%}
+<ul class="pubs news wide">
+  {%- for item in site.data.news %}
+  <li class="pubs__row news__row">
+    <span class="pubs__year">{{ item.date | escape }}</span>
+    <span class="pubs__text">
+      <a class="news__title" href="{{ item.url }}">{{ item.title | escape }}</a>
+      <span class="news__meta">{{ item.source | escape }}{% if item.note and item.note != "" %} · {{ item.note | escape }}{% endif %}</span>
+    </span>
+  </li>
+  {%- endfor %}
+</ul>

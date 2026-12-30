@@ -33,3 +33,7 @@ and Hong Kong.
 - Teaching Academy Early Career Fellows Program, University of Georgia, 2025–2026
 - Generative AI & Teaching Fellows Program, University of Georgia, 2025–2026
 - Service-Learning Fellows Program, University of Georgia, 2024–2025
+
+## In the news
+
+{% include news.html %}

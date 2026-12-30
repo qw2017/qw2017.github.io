@@ -17,7 +17,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Source+Sans+3:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   <script src="{{ '/assets/js/site.js' | relative_url }}" defer onerror="document.documentElement.classList.remove('js')"></script>
 </head>
@@ -29,6 +29,9 @@
         {{ content }}
       </main>
       <footer class="page-foot">
+        {%- if site.author.email and site.author.email != "" %}
+        <p class="page-foot__email"><a href="mailto:{{ site.author.email }}">{{ site.author.email | escape }}</a></p>
+        {%- endif %}
         <p class="copyright">&copy; {{ site.time | date: '%Y' }} {{ site.author.name | escape }}</p>
       </footer>
     </div>

@@ -1,24 +1,25 @@
-# Courses, grouped. Groups and courses appear in the order listed here.
+# Courses, grouped. Groups and courses appear in the order listed here
+# (higher course numbers first).
 # `level` and `url` are optional.
 
 - group: "Design studios"
   items:
-    - code: "LAND 6030"
-      title: "LA Studio 3: Ecology Studio"
-      level: "2nd-year MLA"
-      terms: "Fall 2026"
     - code: "PLAN 6520 / LAND 4912"
       title: "Urban Planning and Design Studio I"
       level: "1st-year MUPD, 2nd-year MLA and 4th-year BLA"
       terms: "Fall 2024, Fall 2025"
-    - code: "LAND 3040S"
-      title: "Landscape Architecture Design Studio IV: Residential and Mixed-Use Design"
-      level: "2nd-year BLA"
-      terms: "Spring 2024, Spring 2025, Spring 2026"
+    - code: "LAND 6030"
+      title: "LA Studio 3: Ecology Studio"
+      level: "2nd-year MLA"
+      terms: "Fall 2026"
     - code: "LAND 4095S / 6912"
       title: "Sustainability in Design"
       level: "4th-year BLA"
       terms: "Fall 2023"
+    - code: "LAND 3040S"
+      title: "Landscape Architecture Design Studio IV: Residential and Mixed-Use Design"
+      level: "2nd-year BLA"
+      terms: "Spring 2024, Spring 2025, Spring 2026"
 
 - group: "Lecture and technical courses"
   items:
