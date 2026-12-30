@@ -1,5 +1,6 @@
 ---
 title: "UGA–LSU Interdisciplinary Resilience Studios"
+short_title: "Resilience studios"   # short name on the home page picture
 summary: "A cross-institutional studio where planning and landscape architecture students design for community resilience together."
 image: /assets/images/projects/art-studios.svg
 image_alt: ""

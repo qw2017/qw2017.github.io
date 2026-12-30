@@ -226,6 +226,41 @@
 
   Array.prototype.forEach.call(document.querySelectorAll('canvas[data-contours]'), contours);
 
+  /* ---- Home: the project picture under the pointer opens wide -------- */
+  Array.prototype.forEach.call(document.querySelectorAll("[data-slats]"), function (row) {
+    var slats = Array.prototype.slice.call(row.querySelectorAll(".slat"));
+    function open(target) {
+      slats.forEach(function (slat) { slat.classList.toggle("is-open", slat === target); });
+    }
+    slats.forEach(function (slat) {
+      slat.addEventListener("pointerenter", function (event) {
+        if (event.pointerType === "mouse") open(slat);
+      });
+      slat.addEventListener("focus", function () { open(slat); });
+    });
+
+    /* Left alone, the row opens the next picture every few seconds. */
+    var wide = window.matchMedia("(min-width: 68.01rem) and (hover: hover)");
+    var busy = false;      /* the pointer or the keyboard is on the row */
+    var onScreen = true;
+    function next() {
+      if (busy || !onScreen || document.hidden || reduceMotion || !wide.matches) return;
+      var current = 0;
+      slats.forEach(function (slat, i) { if (slat.classList.contains("is-open")) current = i; });
+      open(slats[(current + 1) % slats.length]);
+    }
+    row.addEventListener("pointerenter", function () { busy = true; });
+    row.addEventListener("pointerleave", function () { busy = false; });
+    row.addEventListener("focusin", function () { busy = true; });
+    row.addEventListener("focusout", function () { busy = false; });
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        onScreen = entries[0].isIntersecting;
+      }, { threshold: 0.3 }).observe(row);
+    }
+    if (slats.length > 1) setInterval(next, 5500);
+  });
+
   /* ---- Publications: show one type at a time ------------------------- */
   var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
   var groups = Array.prototype.slice.call(document.querySelectorAll('.pub-group'));

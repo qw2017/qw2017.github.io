@@ -1,5 +1,6 @@
 ---
 title: "From Ideas to Actions: Hazard Mitigation Policy Adoption"
+short_title: "Policy adoption"   # short name on the home page picture
 summary: "How hazard mitigation policies get adopted, studied through the floodplain property buyout program."
 image: /assets/images/projects/art-buyouts.svg
 image_alt: ""

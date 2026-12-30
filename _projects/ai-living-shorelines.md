@@ -1,5 +1,6 @@
 ---
 title: "AI-Assisted Ideation and Digital Fabrication for Living Shorelines"
+short_title: "Living shorelines"   # short name on the home page picture
 summary: "Third-year landscape architecture students combine AI-assisted ideation with digital fabrication to design adaptive living shoreline infrastructure."
 image: /assets/images/projects/art-shoreline.svg
 image_alt: ""
