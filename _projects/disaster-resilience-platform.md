@@ -7,7 +7,7 @@ image_alt: ""
 order: 1
 role: "Principal Investigator"
 period: "2026–present"
-funding: "Presidential Interdisciplinary Seed Grant, University of Georgia (2025 cohort)"
+funding: "Presidential Interdisciplinary Seed Grant, University of Georgia (2025 cohort), $100,000"
 ---
 
 Many communities have access to a great deal of environmental and hazard data,
