@@ -1445,7 +1445,7 @@ h3 {
    ------------------------------------------------------------------ */
 .about-head {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(18rem, 44%, 26.9rem);
+  grid-template-columns: minmax(0, 1fr) clamp(16.5rem, 39%, 23.5rem);
   gap: clamp(1.5rem, 4vw, 3.5rem);
   align-items: center;
   margin-bottom: 3rem;
@@ -1503,7 +1503,7 @@ h3 {
   }
 
   .portrait {
-    max-width: 100%;
+    max-width: 19rem;
     order: -1;
   }
 }
