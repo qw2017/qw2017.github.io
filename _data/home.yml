@@ -1,0 +1,12 @@
+# The two large pictures on the home page, each leading to a page.
+- label: "Research"
+  title: "X-Resilience Lab"
+  summary: "Projects on hazard mitigation policy, living shorelines and planning tools for climate adaptation."
+  url: "/x-resilience-lab/"
+  image: "/assets/images/projects/art-lab.svg"
+
+- label: "Teaching"
+  title: "Courses"
+  summary: "Design studios and lecture courses at the University of Georgia, with student work and the awards it has received."
+  url: "/courses/"
+  image: "/assets/images/projects/art-sheets.svg"

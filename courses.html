@@ -1,28 +1,42 @@
 ---
-layout: page
+layout: default
 title: Courses
 permalink: /courses/
+lead: "Design studios and lecture courses at the University of Georgia, with selected student work and the awards it has received."
+show_reserved: true     # true shows empty frames where student work will go; false hides them
 ---
+<header class="band">
+  <canvas class="band__canvas" data-contours aria-hidden="true"></canvas>
+  <div class="band__inner">
+    <h1 class="display">{{ page.title | escape }}</h1>
+    {%- if page.lead %}
+    <p class="lead">{{ page.lead }}</p>
+    {%- endif %}
+    <nav class="jump" aria-label="On this page">
+      <a href="#design-studios">Design studios</a>
+      {%- for group in site.data.courses %}
+      <a href="#{{ group.group | slugify }}">{{ group.group | escape }}</a>
+      {%- endfor %}
+    </nav>
+  </div>
+</header>
+
+<section class="course-group" id="design-studios">
+  <h2 class="group-title">Design studios</h2>
+  <ul class="courses courses--entries courses--studios">
+    {%- for studio in site.data.studios %}
+    {% include course-entry.html course=studio thumb=true %}
+    {%- endfor %}
+  </ul>
+</section>
+
 {%- for group in site.data.courses %}
-<h2 class="wide">{{ group.group | escape }}</h2>
-<ul class="courses wide">
-  {%- for course in group.items %}
-  <li class="courses__row">
-    <span class="courses__code">{{ course.code | escape }}</span>
-    <span class="courses__main">
-      <span class="courses__title">
-        {%- if course.url and course.url != "" -%}
-        <a href="{{ course.url }}">{{ course.title | escape }}</a>
-        {%- else -%}
-        {{ course.title | escape }}
-        {%- endif -%}
-      </span>
-      {%- if course.level and course.level != "" %}
-      <span class="courses__level">{{ course.level | escape }}</span>
-      {%- endif %}
-    </span>
-    <span class="courses__terms">{{ course.terms | escape }}</span>
-  </li>
-  {%- endfor %}
-</ul>
+<section class="course-group" id="{{ group.group | slugify }}">
+  <h2 class="group-title">{{ group.group | escape }}</h2>
+  <ul class="courses courses--entries">
+    {%- for course in group.items %}
+    {% include course-entry.html course=course thumb=false %}
+    {%- endfor %}
+  </ul>
+</section>
 {%- endfor %}

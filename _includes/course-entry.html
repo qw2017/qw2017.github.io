@@ -1,0 +1,73 @@
+{%- comment -%}
+  One course on the Courses page: a row with its details, then up to three
+  frames for student work. Use: {% include course-entry.html course=c thumb=true %}
+{%- endcomment -%}
+{%- assign c = include.course -%}
+{%- assign cid = c.id | default: c.code | slugify -%}
+{%- assign have = c.work.size | default: 0 -%}
+{%- assign spare = 3 | minus: have -%}
+<li class="course-entry" id="{{ cid }}">
+  <div class="courses__row">
+    {%- if include.thumb %}
+    <span class="courses__thumb">
+      {%- if c.image and c.image != "" %}
+      <img src="{{ c.image | relative_url }}" alt="" loading="lazy">
+      {%- endif %}
+    </span>
+    {%- endif %}
+    <span class="courses__code">{{ c.code | escape }}</span>
+    <span class="courses__main">
+      <span class="courses__title">
+        {%- if c.link and c.link != "" -%}
+        <a href="{{ c.link | relative_url }}">{{ c.title | escape }}</a>
+        {%- else -%}
+        {{ c.title | escape }}
+        {%- endif -%}
+      </span>
+      {%- if c.level and c.level != "" %}
+      <span class="courses__level">{{ c.level | escape }}</span>
+      {%- endif %}
+    </span>
+    <span class="courses__terms">{{ c.terms | escape }}</span>
+  </div>
+  {%- if have > 0 or page.show_reserved %}
+  <div class="pieces">
+    {%- for piece in c.work %}
+    <article class="piece reveal">
+      <div class="piece__frame{% unless piece.image and piece.image != "" %} piece__frame--empty{% endunless %}">
+        {%- if piece.image and piece.image != "" %}
+        <img src="{{ piece.image | relative_url }}" alt="{{ piece.title | escape }}" loading="lazy">
+        {%- else %}
+        <span class="piece__empty">Image to be added</span>
+        {%- endif %}
+      </div>
+      <h3 class="piece__title">
+        {%- if piece.link and piece.link != "" -%}
+        <a href="{{ piece.link | relative_url }}">{{ piece.title | escape }}</a>
+        {%- else -%}
+        {{ piece.title | escape }}
+        {%- endif -%}
+      </h3>
+      <p class="piece__meta">
+        {%- if piece.year and piece.year != "" %}<span class="piece__year">{{ piece.year | escape }}</span>{% endif -%}
+        {%- if piece.students and piece.students != "" %} {{ piece.students | escape }}{% endif -%}
+      </p>
+      {%- if piece.awards and piece.awards.size > 0 %}
+      <ul class="piece__awards" aria-label="Awards">
+        {%- for award in piece.awards %}
+        <li><svg class="laurel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M8.6 13.4 7 21l5-2.6 5 2.6-1.6-7.6"/></svg><span>{{ award.name | escape }}{% if award.year and award.year != "" %}, {{ award.year | escape }}{% endif %}</span></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </article>
+    {%- endfor %}
+    {%- if page.show_reserved and spare > 0 %}
+    {%- for n in (1..spare) %}
+    <div class="piece piece--reserved reveal" aria-hidden="true">
+      <div class="piece__frame piece__frame--empty"><span class="piece__empty">Student work</span></div>
+    </div>
+    {%- endfor %}
+    {%- endif %}
+  </div>
+  {%- endif %}
+</li>

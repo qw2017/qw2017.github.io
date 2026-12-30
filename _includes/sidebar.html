@@ -19,7 +19,7 @@
       {%- for item in site.data.navigation -%}
         {%- assign current = false -%}
         {%- if page.url == item.url -%}{%- assign current = true -%}{%- endif -%}
-        {%- if item.url == '/' and page.collection == 'projects' -%}{%- assign current = true -%}{%- endif %}
+        {%- if item.url == '/x-resilience-lab/' and page.collection == 'projects' -%}{%- assign current = true -%}{%- endif %}
       <a href="{{ item.url | relative_url }}"{% if current %} class="is-current"{% endif %}>{{ item.title | escape }}</a>
       {%- endfor %}
     </nav>

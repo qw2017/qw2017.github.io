@@ -1,0 +1,77 @@
+# Design studios, listed first on the Courses page, in display order.
+# Each studio is one row, with its student work right under it.
+#
+# For each studio:
+#   id       short name used in links (letters, numbers and dashes only)
+#   code, title, level, terms
+#   image    the picture beside the studio
+#   with     partners or co-instructors (optional)
+#   link     a page with more about the studio (optional)
+#   work     student work, one entry per project (optional):
+#              title     name of the student project
+#              link      a page about it (optional)
+#              year      year of the studio
+#              students  who made it (optional)
+#              image     a picture of the work, e.g. /assets/images/studios/eco-collective.jpg
+#                        (leave empty to show an empty frame until a picture is ready)
+#              awards    list of awards won by this one project, each with `name` and `year`;
+#                        they are shown side by side under the project
+#
+# Each studio shows up to three frames; those without student work yet stay
+# empty, as long as `show_reserved` is true at the top of courses.html.
+
+- id: "plan-6520"
+  code: "PLAN 6520 / LAND 4912"
+  title: "Urban Planning and Design Studio I"
+  level: "1st-year MUPD, 2nd-year MLA and 4th-year BLA"
+  terms: "Fall 2024, Fall 2025"
+  image: "/assets/images/projects/art-studios.svg"
+  summary: "Planning and landscape architecture students at the University of Georgia work with landscape architecture students at Louisiana State University on design for community resilience."
+  with: "Y. Wang, Louisiana State University"
+  link: "/uga-lsu-resilience-studios/"
+  work:
+    - title: "Eco|Collective: Design Inclusive Future for Savannah, Georgia"
+      year: "2024"
+      students: "Joanna Waliuba and Nazrin Aliyeva (Master of Urban Planning and Design, UGA) with Gregory Crawford, John Roche and William Fanning (BLA, LSU)"
+      image: ""
+      awards:
+        - name: "ASLA Georgia Student Honor Award"
+          year: "2025"
+        - name: "ASLA Louisiana Student Merit Award"
+          year: "2026"
+    - title: "Flow, Form, and Co-Production"
+      year: "2025"
+      students: "Boyu Huang and Yu Zhou (MLA, UGA) with Emilie Hebert, Laura N Ramos Ramirez and Catherine C Frampton (MLA, LSU) and Hongyi Luo (MLA, Rhode Island School of Design)"
+      image: ""
+      awards:
+        - name: "ASLA Georgia Student Honor Award"
+          year: "2026"
+        - name: "ASLA Louisiana Student Honor Award"
+          year: "2026"
+
+- id: "land-6030"
+  code: "LAND 6030"
+  title: "LA Studio 3: Ecology Studio"
+  level: "2nd-year MLA"
+  terms: "Fall 2026"
+  image: "/assets/images/projects/art-ecology.svg"
+  summary: ""
+  work: []
+
+- id: "land-4095s"
+  code: "LAND 4095S / 6912"
+  title: "Sustainability in Design"
+  level: "4th-year BLA"
+  terms: "Fall 2023"
+  image: "/assets/images/projects/art-sustain.svg"
+  summary: ""
+  work: []
+
+- id: "land-3040s"
+  code: "LAND 3040S"
+  title: "Landscape Architecture Design Studio IV: Residential and Mixed-Use Design"
+  level: "2nd-year BLA"
+  terms: "Spring 2024, Spring 2025, Spring 2026"
+  image: "/assets/images/projects/art-residential.svg"
+  summary: ""
+  work: []

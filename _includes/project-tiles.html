@@ -1,0 +1,22 @@
+{%- comment -%} The project pictures, two to a row. Used on the lab page. {%- endcomment -%}
+{%- assign tile_projects = site.projects | sort: "order" %}
+<div class="tiles tiles--inset wide">
+  {%- for project in tile_projects %}
+  {%- assign num = forloop.index | prepend: '0' | slice: -2, 2 %}
+  <a class="tile reveal" href="{{ project.url | relative_url }}">
+    {%- if project.image %}
+    <img class="tile__img" src="{{ project.image | relative_url }}" alt="" loading="lazy" style="view-transition-name: p-{{ project.slug }}">
+    {%- endif %}
+    <span class="tile__arrow" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+    </span>
+    <span class="tile__body">
+      <span class="tile__num">{{ num }}</span>
+      <span class="tile__title">{{ project.title | escape }}</span>
+      {%- if project.summary %}
+      <span class="tile__summary"><span>{{ project.summary }}</span></span>
+      {%- endif %}
+    </span>
+  </a>
+  {%- endfor %}
+</div>

@@ -1190,14 +1190,264 @@ h3 {
   border-top: 0;
 }
 
+/* Tiles placed inside a text page (the lab page) sit flush with the text. */
+.tiles--inset {
+  padding: 0;
+  margin: 0.5rem 0 1rem;
+}
+
+/* ------------------------------------------------------------------
+   Courses: a title band, the course lists (studios first), then the
+   student work with its awards
+   ------------------------------------------------------------------ */
+.group-title {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(1.9rem, 1.4rem + 1.6vw, 2.8rem);
+  font-weight: 500;
+  letter-spacing: -0.018em;
+  line-height: 1.1;
+}
+
+.course-group {
+  padding: clamp(2.5rem, 6vw, 4rem) var(--pad) 0;
+  scroll-margin-top: 1rem;
+}
+
+.course-group .group-title {
+  padding-bottom: 1.25rem;
+}
+
+.course-group:last-of-type {
+  padding-bottom: clamp(3rem, 7vw, 5.5rem);
+}
+
+.course-group .courses {
+  border-top: 1px solid var(--ink);
+}
+
+/* Each course is a row, then its student work right under it. Studios also get a small picture. */
+.course-entry {
+  padding-bottom: 2.25rem;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 1rem;
+}
+
+.courses--entries .courses__row {
+  border-bottom: 0;
+}
+
+.courses--studios .courses__row {
+  grid-template-columns: 6.5rem 7rem minmax(0, 1fr) auto;
+  align-items: center;
+}
+
+.piece__title a {
+  text-decoration: none;
+}
+
+.piece__title a:hover {
+  color: var(--accent);
+}
+
+.courses__thumb {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--side-bg);
+}
+
+.courses__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease);
+}
+
+.courses__row:hover .courses__thumb img {
+  transform: scale(1.12);
+}
+
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 2rem;
+}
+
+.jump a {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--side-line);
+  border-radius: 99px;
+  color: var(--side-ink);
+  font-size: 0.92rem;
+  text-decoration: none;
+  transition: background 0.25s, border-color 0.25s, color 0.25s;
+}
+
+.jump a:hover {
+  border-color: var(--side-accent);
+  background: var(--side-accent);
+  color: #111;
+}
+
+.laurel {
+  flex: none;
+  color: var(--accent-bright);
+}
+
+.pieces {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.js .piece.reveal:nth-child(3n + 2) {
+  transition-delay: 0.08s;
+}
+
+.js .piece.reveal:nth-child(3n) {
+  transition-delay: 0.16s;
+}
+
+.piece__frame {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.piece__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease);
+}
+
+.piece:hover .piece__frame img {
+  transform: scale(1.05);
+}
+
+/* An empty frame: fine diagonal lines, a dashed edge and marks in two corners. */
+.piece__frame--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed color-mix(in srgb, var(--muted) 45%, transparent);
+  background:
+    linear-gradient(var(--accent-bright), var(--accent-bright)) left 0.9rem top 0.9rem / 1.1rem 1px no-repeat,
+    linear-gradient(var(--accent-bright), var(--accent-bright)) left 0.9rem top 0.9rem / 1px 1.1rem no-repeat,
+    linear-gradient(var(--accent-bright), var(--accent-bright)) right 0.9rem bottom 0.9rem / 1.1rem 1px no-repeat,
+    linear-gradient(var(--accent-bright), var(--accent-bright)) right 0.9rem bottom 0.9rem / 1px 1.1rem no-repeat,
+    repeating-linear-gradient(135deg, transparent 0 11px, color-mix(in srgb, var(--muted) 16%, transparent) 11px 12px),
+    var(--surface);
+}
+
+.piece__empty {
+  padding: 0.3rem 0.9rem;
+  border-radius: 99px;
+  background: var(--bg);
+  font-family: var(--display);
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--muted);
+}
+
+.piece__title {
+  margin: 0.9rem 0 0.4rem;
+  font-family: var(--display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  line-height: 1.18;
+  text-wrap: balance;
+}
+
+.piece__meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.93rem;
+  line-height: 1.45;
+}
+
+.piece__year {
+  margin-right: 0.3rem;
+  font-family: var(--display);
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--ink);
+}
+
+/* All the awards of one project sit together under it. */
+.piece__awards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.85rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.piece__awards li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.75rem 0.3rem 0.55rem;
+  border: 1px solid color-mix(in srgb, var(--accent-bright) 55%, transparent);
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--accent-bright) 8%, transparent);
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+@media (max-width: 64rem) {
+  .pieces {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Keep the empty frames to one tidy row. */
+  .piece--reserved:nth-child(n + 3),
+  .piece:not(.piece--reserved) ~ .piece--reserved {
+    display: none;
+  }
+}
+
+@media (max-width: 48rem) {
+  .courses--studios .courses__row {
+    grid-template-columns: 5rem minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .courses--studios .courses__thumb {
+    grid-row: 1 / span 3;
+  }
+
+  .courses--studios .courses__row > :not(.courses__thumb) {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 36rem) {
+  .pieces {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .piece--reserved:nth-child(n + 2) {
+    display: none;
+  }
+}
+
 /* ------------------------------------------------------------------
    About
    ------------------------------------------------------------------ */
 .about-head {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 15rem;
-  gap: 3rem;
-  align-items: end;
+  grid-template-columns: minmax(0, 1fr) clamp(18rem, 44%, 26.9rem);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
   margin-bottom: 3rem;
   padding-bottom: 3.5rem;
   border-bottom: 1px solid var(--line);
@@ -1253,7 +1503,7 @@ h3 {
   }
 
   .portrait {
-    max-width: 12rem;
+    max-width: 100%;
     order: -1;
   }
 }

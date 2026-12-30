@@ -14,20 +14,10 @@ architecture students at the University of Georgia together with landscape
 architecture students at Louisiana State University. The studio is
 co-advised with Y. Wang (LSU).
 
-## Studio projects
+## Student work
 
-### Eco&#124;Collective: Design Inclusive Future for Savannah, Georgia (2024)
-
-Joanna Waliuba and Nazrin Aliyeva (Master of Urban Planning and Design, UGA)
-with Gregory Crawford, John Roche and William Fanning (BLA, LSU). ASLA Georgia
-Student Honor Award and ASLA Louisiana Student Award, 2025–2026.
-
-### Flow, Form, and Co-Production (2025)
-
-Boyu Huang and Yu Zhou (MLA, UGA) with Emilie Hebert, Laura N Ramos Ramirez and
-Catherine C Frampton (MLA, LSU) and Hongyi Luo (MLA, Rhode Island School of
-Design). ASLA Georgia Student Honor Award and ASLA Louisiana Student Award,
-2026.
+Student projects from the studio, and the awards they have received, are on
+the [Courses]({{ '/courses/#plan-6520' | relative_url }}) page.
 
 ## Related
 

@@ -12,14 +12,9 @@ policies, and how planning and design can help communities adapt to climate
 change. The lab works through research, design studios and teaching, with
 community partners and with colleagues at other universities.
 
-## Current work
+## Projects
 
-<ul>
-  {%- assign lab_projects = site.projects | sort: "order" -%}
-  {%- for project in lab_projects %}
-  <li><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></li>
-  {%- endfor %}
-</ul>
+{% include project-tiles.html %}
 
 ## People
 
