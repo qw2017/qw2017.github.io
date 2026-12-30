@@ -4,7 +4,7 @@ short_title: "Resilience Quotient"   # short name on the home page picture
 summary: "A planning tool that connects planning policy and practice for climate change adaptation."
 image: /assets/images/projects/art-quotient.svg
 image_alt: ""
-order: 4
+order: 5
 partners: "Y. Zhang, M. Simons and J. Sharp"
 ---
 

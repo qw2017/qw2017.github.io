@@ -773,6 +773,12 @@ h3 {
   text-decoration: none;
 }
 
+/* With an odd number of projects, the first one takes the full row. */
+.slat:first-child:nth-last-child(odd) {
+  grid-column: 1 / -1;
+  aspect-ratio: 21 / 9;
+}
+
 .slat:hover {
   color: #fff;
 }
@@ -861,11 +867,16 @@ h3 {
   .slats {
     grid-template-columns: minmax(0, 1fr);
   }
+
+  .slat:first-child:nth-last-child(odd) {
+    aspect-ratio: 4 / 3;
+  }
 }
 
 /* With a mouse on a wide window: narrow slices, the chosen one opens wide. */
-@media (min-width: 68.01rem) and (hover: hover) {
+@media (min-width: 72.01rem) and (hover: hover) {
   .slats {
+    --open: 4.4;   /* how many times wider the open picture is */
     display: flex;
     height: clamp(23rem, 58vh, 35rem);
     container-type: inline-size;
@@ -873,12 +884,16 @@ h3 {
 
   .slat {
     flex: 1 1 0;
-    aspect-ratio: auto;
     transition: flex-grow 0.75s var(--ease);
   }
 
+  .slat,
+  .slat:first-child:nth-last-child(odd) {
+    aspect-ratio: auto;
+  }
+
   .slat.is-open {
-    flex-grow: 3.4;
+    flex-grow: var(--open);
   }
 
   .slat:not(.is-open) .slat__img {
@@ -923,8 +938,9 @@ h3 {
 
   .slat__body {
     right: auto;
-    width: 30rem;
-    width: min(34rem, 49cqw);
+    width: 28rem;
+    /* as wide as the open picture, whatever the number of pictures (--n) */
+    width: min(34rem, calc((100cqw - (var(--n, 4) - 1) * var(--gutter)) * var(--open) / (var(--n, 4) - 1 + var(--open))));
     opacity: 0;
     transform: translateY(1.25rem);
     transition: opacity 0.25s, transform 0.5s var(--ease);

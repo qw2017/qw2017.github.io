@@ -240,7 +240,7 @@
     });
 
     /* Left alone, the row opens the next picture every few seconds. */
-    var wide = window.matchMedia("(min-width: 68.01rem) and (hover: hover)");
+    var wide = window.matchMedia("(min-width: 72.01rem) and (hover: hover)");
     var busy = false;      /* the pointer or the keyboard is on the row */
     var onScreen = true;
     function next() {

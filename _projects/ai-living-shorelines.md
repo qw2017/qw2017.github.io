@@ -4,7 +4,7 @@ short_title: "Living shorelines"   # short name on the home page picture
 summary: "Third-year landscape architecture students combine AI-assisted ideation with digital fabrication to design adaptive living shoreline infrastructure."
 image: /assets/images/projects/art-shoreline.svg
 image_alt: ""
-order: 1
+order: 2
 role: "Principal Investigator"
 period: "2024–2025"
 funding: "Learning Technologies Grant, Center for Teaching and Learning, University of Georgia"

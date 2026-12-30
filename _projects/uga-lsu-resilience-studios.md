@@ -4,7 +4,7 @@ short_title: "Resilience studios"   # short name on the home page picture
 summary: "A cross-institutional studio where planning and landscape architecture students design for community resilience together."
 image: /assets/images/projects/art-studios.svg
 image_alt: ""
-order: 2
+order: 3
 role: "Studio instructor and co-advisor"
 period: "2024–present"
 partners: "Y. Wang, Louisiana State University"

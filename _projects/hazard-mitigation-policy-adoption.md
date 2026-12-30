@@ -4,7 +4,7 @@ short_title: "Policy adoption"   # short name on the home page picture
 summary: "How hazard mitigation policies get adopted, studied through the floodplain property buyout program."
 image: /assets/images/projects/art-buyouts.svg
 image_alt: ""
-order: 3
+order: 4
 role: "Doctoral research"
 partners: "Dr. Yang Zhang, Virginia Tech"
 ---

@@ -21,7 +21,7 @@ news_count: 3          # how many news items the home page shows (newest first)
     <h2 class="label" id="stage-heading">Projects from the X-Resilience Lab</h2>
     <a class="more" href="{{ '/x-resilience-lab/' | relative_url }}">About the lab <span aria-hidden="true">&rarr;</span></a>
   </header>
-  <div class="slats" data-slats>
+  <div class="slats" data-slats style="--n: {{ projects.size }}">
     {%- for project in projects %}
     <a class="slat{% if forloop.first %} is-open{% endif %}" href="{{ project.url | relative_url }}">
       {%- if project.image %}
